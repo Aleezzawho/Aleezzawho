@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Aleezzawho">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2496ED&center=true&vCenter=true&width=520&lines=Data+Engineering+Student;Building+Batch+%26+Streaming+Pipelines;Spark+%7C+Kafka+%7C+Airflow+%7C+ClickHouse;Quera+Data+Engineering+Bootcamp" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2496ED&center=true&vCenter=true&width=520&lines=Junior+Data+Engineer;Building+Batch+%26+Streaming+Pipelines;Spark+%7C+Kafka+%7C+Airflow+%7C+ClickHouse;Open+To+Work" alt="Typing SVG" />
   </a>
 </p>
 
@@ -49,8 +49,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aleezzawho&show_icons=true&theme=default&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aleezzawho&layout=compact&hide_border=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Aleezzawho&show_icons=true&theme=default&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aleezzawho&layout=compact&hide_border=true" />
 </p>
 
 <br>
