@@ -12,8 +12,8 @@
 
 - 🎓 B.E. student in Computer Engineering at **Imam Khomeini International University**
 - 📊 Building end-to-end data pipelines through the **Quera Data Engineering Bootcamp**
-- 🔧 Working on a team pipeline project: `Kafka → Spark Structured Streaming → Apache Iceberg → Airflow → ClickHouse → Metabase`
-- 🌱 Currently deep in gold-layer modeling, idempotent ETL design, and Airflow DAG factories
+- ✅ Recently completed a team pipeline project: `Kafka → Spark Structured Streaming → Apache Iceberg → Airflow → ClickHouse → Metabase`
+- 🌱 Sharpening skills in gold-layer modeling, idempotent ETL design, and Airflow DAG factories
 
 <br>
 
@@ -42,16 +42,7 @@
 
 ### 🚀 Featured Project
 
-**[data-platform](https://github.com/Aleezzawho/data-platform)** — an end-to-end data pipeline built with a Kafka → Spark Structured Streaming → Apache Iceberg → Airflow → ClickHouse → Metabase architecture, including gold-layer OBT design and idempotent ETL jobs.
-
-<br>
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Aleezzawho&show_icons=true&theme=default&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aleezzawho&layout=compact&hide_border=true" />
-</p>
+**[data-platform](https://github.com/Aleezzawho/data-platform)** — a completed end-to-end data pipeline built with a Kafka → Spark Structured Streaming → Apache Iceberg → Airflow → ClickHouse → Metabase architecture, including gold-layer OBT design and idempotent ETL jobs.
 
 <br>
 
